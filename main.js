@@ -140,6 +140,10 @@ function openGift() {
         var msg = MESSAGES[name] || DEFAULT;
         text.textContent = msg + ' ' + FROM;
         document.getElementById('gift').classList.add('open');
+
+        var music = document.getElementById('music');
+        music.volume = 0.6;
+        music.play();
     }
     box.classList.add('show');
 }
