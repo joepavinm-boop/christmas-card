@@ -81,7 +81,7 @@ var MESSAGES = {
 };
 var DEFAULT = "Wishing you joy, love and peace this Christmas!";
 var FROM = "With love, Joepavin";
-var TEST_MODE = true;
+var TEST_MODE = false;
 
 
 var flakes = document.getElementById('snow');
