@@ -40,7 +40,7 @@ var MESSAGES = {
     
     Wishing you and uncle a Merry Christmas and a Happy New Year.❤️🎄
     `,
-    priscila: `Merry Christmas to you and your entire family!❤️
+    priscilla: `Merry Christmas to you and your entire family!❤️
     
     I want to sincerely thank you for the love care support you've shown me.
     Aunty ,thank you for always being there for me emotionally, and let Uncle John know I'm thankful for the wisdom, life advice and guidance he's shared with me.
